@@ -77,7 +77,7 @@ const routes = [
   ["family", "users", "Người thân"],
 ];
 const brand = () =>
-  `<div class="brand"><span class="logo">${I("logo")}</span>MediBox<span style="color:var(--teal);margin-left:-8px">.</span></div>`;
+  `<div class="brand"><span class="logo">${I("logo")}</span>MediBox</div>`;
 const button = (label, action, ico = "", cls = "") =>
   `<button type="button" class="btn ${cls}" data-action="${action}">${ico ? I(ico) : ""}${label}</button>`;
 const ib = (ico, action, label, cls = "") =>
